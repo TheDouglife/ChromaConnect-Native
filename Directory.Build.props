@@ -8,7 +8,7 @@
     <RepositoryUrl>https://github.com/ChromaControl/Native</RepositoryUrl>
     <PackageProjectUrl>https://github.com/ChromaControl/Native</PackageProjectUrl>
     <PackageReleaseNotes>https://github.com/ChromaControl/Native/releases</PackageReleaseNotes>
-    <PackageTags>ChromaControl</PackageTags>
+    <PackageTags>ChromaConnect</PackageTags>
   </PropertyGroup>
 
   <PropertyGroup>
